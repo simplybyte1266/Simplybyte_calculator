@@ -83,6 +83,7 @@
       <button class="operator" onclick="appendValue('+')">+</button>
 
       <button class="clear" onclick="clearResult()">C</button>
+      <button onclick="backspace()">⌫</button>
     </div>
   </div>
 
@@ -104,6 +105,10 @@
     function clearResult() {
       result.value = '';
     }
+    // ✅ NEW FEATURE FUNCTION
+  function backspace() {
+    result.value = result.value.slice(0, -1);
+  }
   </script>
 
 </body>
